@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prueba Jenkins</title>
+</head>
+<body>
+    <h1>Hola Jenkins</h1>
+    <p>Web de prueba funcionando</p>
+</body>
+</html>
+
